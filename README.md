@@ -135,19 +135,11 @@ The system evaluates network and data transmission performance using:
 
 ## 📸 Project Screenshots
 
-Add screenshots of your application below to demonstrate its working.
-
-| Network Graph | Location Tracking |
-|---|---|
-| Add network graph screenshot | Add location history screenshot |
-
-| Shortest Path | Data Compression |
-|---|---|
-| Add routing screenshot | Add compression comparison screenshot |
-
-| Packet Transmission | GUI |
-|---|---|
-| Add packet transmission screenshot | Add application screenshot |
+<img width="1846" height="709" alt="{0381BAB0-3CFB-492A-86F8-7C750349758F}" src="https://github.com/user-attachments/assets/73a75fab-0298-4364-92e8-5bb1f36eebb8" />
+<img width="1303" height="629" alt="image" src="https://github.com/user-attachments/assets/c0a637c6-925c-419c-8366-e72727aaa356" />
+<img width="1123" height="754" alt="{E733E82E-B265-4F22-BB64-91384986D11E}" src="https://github.com/user-attachments/assets/a6898812-e038-4f24-af17-5caa4f87c763" />
+<img width="378" height="853" alt="{DAE6AE82-0A19-4829-A6C0-F20B3521CEB4}" src="https://github.com/user-attachments/assets/56293e28-b322-46a0-a5f0-2397d4cf2771" />
+<img width="354" height="278" alt="{FF932698-39C4-4162-B581-922EF6488244}" src="https://github.com/user-attachments/assets/c2fce1eb-35ad-45c4-a812-7f1cc4358662" />
 
 ## 🔮 Future Scope
 
